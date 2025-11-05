@@ -1,0 +1,47 @@
+/* === General Page Layout === */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf7ea;
+    color: #064420;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Header === */
+header {
+    background-color: #064420;
+    color: white;
+    padding: 20px 0;
+}
+
+nav a {
+    color: #0b8457;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #05552d;
+}
+
+/* === Content Section === */
+section {
+    margin: 40px;
+}
+
+/* === Footer === */
+footer {
+    background-color: #064420;
+    color: white;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+/* === Images === */
+img {
+    border: 3px solid #0b8457;
+    border-radius: 8px;
+    margin-top: 15px;
+}
